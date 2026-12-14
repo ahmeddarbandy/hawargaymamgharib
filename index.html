@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هەوارگەی مام غەریب | ماسی فرێش و چێشتخانە لە ساڵی ٢٠١٠ـەوە</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Multilingual Fonts (Vazirmatn, Noto Sans Arabic, Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'Noto Sans Arabic', 'Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brandGreen: '#30d62c',
+                        brandOrange: '#ff6b00',
+                        riverDark: '#06161e',
+                        riverDeep: '#0b2532',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Vazirmatn', 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+            background-color: #06161e;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+        }
+        .glass-card {
+            background: rgba(15, 39, 52, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-nav {
+            background: rgba(6, 22, 30, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(48, 214, 44, 0.2);
+        }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(6, 22, 30, 0.68), rgba(6, 22, 30, 0.92)),
+                              url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        @media (max-width: 768px) {
+            .hero-bg {
+                background-attachment: scroll;
+            }
+        }
+        .text-gradient-brand {
+            background: linear-gradient(135deg, #30d62c 0%, #a3e635 50%, #ff6b00 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .lang-btn.active {
+            background-color: #30d62c;
+            color: #06161e;
+            font-weight: 800;
+            box-shadow: 0 2px 10px rgba(48, 214, 44, 0.35);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brandOrange selection:text-white">
+
+    <!-- Top Notification / Quick Bar -->
+    <div class="bg-gradient-to-l from-brandGreen/20 via-riverDeep to-brandOrange/20 border-b border-white/10 py-2 px-4 text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-slate-200">
+                <i class="fa-solid fa-location-dot text-brandOrange animate-bounce"></i>
+                <span data-i18n="topAddress">چۆمان - ڕێگای گشتی حاجی ئۆمەران، سەرووی گوندی دەربەند</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:07501335292" dir="ltr" class="text-brandGreen hover:underline font-semibold flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-xs"></i> 0750 133 5292
+                </a>
+                <span class="text-slate-600">|</span>
+                <a href="tel:07734409214" dir="ltr" class="text-brandOrange hover:underline font-semibold flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-xs"></i> 0773 440 9214
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24 gap-2">
+                <!-- Brand Logo - Local file 'logo.jpg' uncropped -->
+                <a href="#home" class="flex items-center gap-3 group shrink-0">
+                    <div class="bg-white px-2.5 py-1.5 rounded-xl shadow-md flex items-center justify-center shrink-0">
+                        <img src="logo.jpg" 
+                             onerror="this.onerror=null; this.src='https://placehold.co/220x160/ffffff/000000?text=HAWARGAY+MAM+GHARIB';"
+                             alt="HAWARGAY MAM GHARIB RESORT & FISH RESTAURANT" 
+                             class="h-14 sm:h-16 w-auto max-w-[130px] sm:max-w-[160px] object-contain block">
+                    </div>
+                    <div class="hidden sm:block">
+                        <div class="flex items-center gap-1.5">
+                            <span data-i18n="brandName" class="text-lg lg:text-xl font-extrabold text-white tracking-tight">هەوارگەی مام غەریب</span>
+                        </div>
+                        <p data-i18n="brandSub" class="text-[11px] lg:text-xs text-[#30d62c] font-medium">ماسی فرێش و چێشتخانە • لە ساڵی ٢٠١٠ـەوە</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-200">
+                    <a href="#home" data-i18n="navHome" class="hover:text-[#30d62c] transition-colors">سەرەتا</a>
+                    <a href="#about" data-i18n="navAbout" class="hover:text-[#30d62c] transition-colors">دەربارەمان</a>
+                    <a href="#fish-products" data-i18n="navFish" class="hover:text-[#30d62c] transition-colors">بەرهەمەکانی ماسی</a>
+                    <a href="#services" data-i18n="navServices" class="hover:text-[#30d62c] transition-colors">چێشتخانە و گەیاندن</a>
+                    <a href="#contact" data-i18n="navContact" class="hover:text-[#ff6b00] transition-colors">ناونیشان و پەیوەندی</a>
+                </nav>
+
+                <!-- Language Switcher & CTA -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- 3-Language Switcher Pill -->
+                    <div class="flex items-center bg-white/10 border border-white/15 rounded-xl p-1 gap-1" role="group" aria-label="Language Switcher">
+                        <button type="button" onclick="setLanguage('ku')" id="btn-lang-ku" class="lang-btn active px-2.5 py-1.5 rounded-lg text-xs font-bold text-slate-200 hover:text-white transition-all">
+                            کوردی
+                        </button>
+                        <button type="button" onclick="setLanguage('ar')" id="btn-lang-ar" class="lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold text-slate-200 hover:text-white transition-all">
+                            عربي
+                        </button>
+                        <button type="button" onclick="setLanguage('en')" id="btn-lang-en" class="lang-btn px-2.5 py-1.5 rounded-lg text-xs font-bold text-slate-200 hover:text-white transition-all">
+                            English
+                        </button>
+                    </div>
+
+                    <a href="#order-now" class="hidden md:inline-flex items-center gap-2 bg-gradient-to-r from-[#30d62c] to-[#24b520] hover:from-[#28c224] hover:to-[#1e9e1a] text-riverDark font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-[#30d62c]/25 transition-all transform hover:-translate-y-0.5 text-xs lg:text-sm shrink-0">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span data-i18n="navOrderBtn">داواکردنی خێرا</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-riverDark/95 border-b border-white/10 px-4 pt-2 pb-6 space-y-3">
+            <a href="#home" data-i18n="navHome" class="block py-2.5 px-3 rounded-lg hover:bg-white/5 text-slate-200 font-medium">سەرەتا</a>
+            <a href="#about" data-i18n="navAbout" class="block py-2.5 px-3 rounded-lg hover:bg-white/5 text-slate-200 font-medium">دەربارەمان</a>
+            <a href="#fish-products" data-i18n="navFish" class="block py-2.5 px-3 rounded-lg hover:bg-white/5 text-slate-200 font-medium">بەرهەمەکانی ماسی</a>
+            <a href="#services" data-i18n="navServices" class="block py-2.5 px-3 rounded-lg hover:bg-white/5 text-slate-200 font-medium">چێشتخانە و گەیاندن</a>
+            <a href="#contact" data-i18n="navContact" class="block py-2.5 px-3 rounded-lg hover:bg-white/5 text-slate-200 font-medium">ناونیشان و پەیوەندی</a>
+            <a href="#order-now" class="flex items-center justify-center gap-2 w-full bg-[#30d62c] text-riverDark font-bold py-3 rounded-xl mt-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span data-i18n="mobileOrderBtn">داواکردن لە ڕێگەی وەتسئاپ</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative hero-bg min-h-[90vh] flex items-center py-16 sm:py-24 overflow-hidden">
+        <div class="absolute top-20 right-10 w-72 h-72 bg-[#30d62c]/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-10 left-10 w-80 h-80 bg-[#ff6b00]/20 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Text Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card border border-[#30d62c]/40 shadow-lg">
+                        <span class="w-2.5 h-2.5 rounded-full bg-[#30d62c] animate-pulse"></span>
+                        <span data-i18n="heroBadge" class="text-xs sm:text-sm font-bold text-slate-100">
+                            لە ساڵی ٢٠١٠ـەوە لەگەڵتانین • زیاتر لە ١٦ ساڵ ئەزموون
+                        </span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-white">
+                        <span class="inline-flex flex-wrap items-center gap-4">
+                            <span class="bg-white p-2.5 rounded-2xl shadow-xl inline-flex items-center justify-center shrink-0">
+                                <img src="logo.jpg" 
+                                     onerror="this.onerror=null; this.src='https://placehold.co/260x190/ffffff/000000?text=HAWARGAY+MAM+GHARIB';"
+                                     alt="HAWARGAY MAM GHARIB RESORT & FISH RESTAURANT" 
+                                     class="h-20 sm:h-24 w-auto max-w-[180px] sm:max-w-[220px] object-contain block">
+                            </span>
+                            <span data-i18n="heroTitle">هەوارگەی مام غەریب</span>
+                        </span>
+                        <span data-i18n="heroSubtitle" class="block mt-3 text-gradient-brand text-2xl sm:text-4xl lg:text-5xl">
+                            تامی ڕەسەنی ماسی فرێش لە باوەشی سروشت و سەر ڕووبار
+                        </span>
+                    </h1>
+
+                    <p data-i18n="heroDesc" class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                        لە دڵی ناوچە شاخاوییە دڵڕفێنەکانی چۆمان و لەسەر ئاوی سازگار و ساردی ڕووبار، باشترین جۆرەکانی ماسی (کاڕب، سەلەموونی گۆشت پڕتەقاڵی، و سەلەموونی گۆشت سپی) بەخێودەکەین و بە فرێشترین شێوە لە چێشتخانەکەمان یان بە گەیاندن پێشکەشتانی دەکەین.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#fish-products" class="inline-flex items-center gap-2.5 bg-gradient-to-l from-[#ff6b00] to-[#ff8800] hover:from-[#e56000] hover:to-[#ff6b00] text-white font-bold px-7 py-4 rounded-2xl shadow-xl shadow-[#ff6b00]/30 transition-all transform hover:-translate-y-1">
+                            <i class="fa-solid fa-fish-fins text-lg"></i>
+                            <span data-i18n="heroBtnFish">بینینی جۆرەکانی ماسی</span>
+                        </a>
+                        <a href="#order-now" class="inline-flex items-center gap-2.5 glass-card hover:bg-white/15 text-white border border-[#30d62c]/50 font-bold px-7 py-4 rounded-2xl transition-all transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-[#30d62c] text-xl"></i>
+                            <span data-i18n="heroBtnOrder">داواکردن و حجزکردن</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Highlights -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-white/10 max-w-xl">
+                        <div>
+                            <div data-i18n="stat1Val" class="text-2xl sm:text-3xl font-black text-[#30d62c]">٢٠١٠</div>
+                            <div data-i18n="stat1Label" class="text-xs sm:text-sm text-slate-400 mt-0.5">ساڵی دامەزراندن</div>
+                        </div>
+                        <div>
+                            <div data-i18n="stat2Val" class="text-2xl sm:text-3xl font-black text-[#ff6b00]">٪١٠٠</div>
+                            <div data-i18n="stat2Label" class="text-xs sm:text-sm text-slate-400 mt-0.5">ماسی فرێش و زیندوو</div>
+                        </div>
+                        <div>
+                            <div data-i18n="stat3Val" class="text-xl sm:text-2xl font-black text-white">سەر ڕووبار</div>
+                            <div data-i18n="stat3Label" class="text-xs sm:text-sm text-slate-400 mt-0.5">کەشێکی شاخاوی و ئارام</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Showcase Card -->
+                <div class="lg:col-span-5 relative animate-float">
+                    <div class="relative rounded-3xl overflow-hidden border-2 border-white/15 shadow-2xl shadow-black/60 glass-card p-3">
+                        <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85" 
+                                 onerror="this.src='https://placehold.co/800x600/0b2532/30d62c?text=Hawargay+Mam+Gharib'"
+                                 alt="Fresh Grilled Fish" 
+                                 class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-riverDark via-transparent to-transparent"></div>
+                            <div class="absolute bottom-4 right-4 left-4 flex items-center justify-between gap-2">
+                                <div class="glass-card px-4 py-2.5 rounded-xl">
+                                    <p data-i18n="cardOverlayTop" class="text-xs text-[#30d62c] font-bold">ئاوی سازگاری کوێستان</p>
+                                    <p data-i18n="cardOverlayBottom" class="text-sm font-extrabold text-white">تامێکی بێ وێنە و تەندروست</p>
+                                </div>
+                                <div class="w-12 h-12 rounded-2xl bg-[#ff6b00] text-white flex items-center justify-center shadow-lg shrink-0">
+                                    <i class="fa-solid fa-fire-flame-curved text-xl"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Feature Bar inside Card -->
+                        <div class="grid grid-cols-2 gap-2 mt-3">
+                            <div class="bg-riverDark/80 rounded-xl p-3 flex items-center gap-3 border border-white/5">
+                                <div class="w-9 h-9 rounded-lg bg-[#30d62c]/20 text-[#30d62c] flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-utensils"></i>
+                                </div>
+                                <div>
+                                    <div data-i18n="miniRestTitle" class="text-xs font-bold text-white">چێشتخانەی ماسی</div>
+                                    <div data-i18n="miniRestSub" class="text-[11px] text-slate-400">دانیشتنی ناو سروشت</div>
+                                </div>
+                            </div>
+                            <div class="bg-riverDark/80 rounded-xl p-3 flex items-center gap-3 border border-white/5">
+                                <div class="w-9 h-9 rounded-lg bg-[#ff6b00]/20 text-[#ff6b00] flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-truck-fast"></i>
+                                </div>
+                                <div>
+                                    <div data-i18n="miniDelivTitle" class="text-xs font-bold text-white">خزمەتگوزاری گەیاندن</div>
+                                    <div data-i18n="miniDelivSub" class="text-[11px] text-slate-400">بە فرێشی دەگاتە دەستت</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Experience Section -->
+    <section id="about" class="py-20 relative bg-riverDeep/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Graphic Collage -->
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+                    <div class="space-y-4">
+                        <div class="rounded-3xl overflow-hidden border border-white/10 shadow-xl h-56">
+                            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x400/0b2532/30d62c?text=Choman+Nature'"
+                                 alt="Choman Mountains" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="glass-card rounded-3xl p-6 border border-[#30d62c]/30">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span class="text-3xl font-black text-[#30d62c]">+16</span>
+                                <span data-i18n="expYearsTitle" class="text-sm font-bold text-white leading-snug">ساڵ ئەزموون لە بەخێوکردن و برژاندنی ماسی</span>
+                            </div>
+                            <p data-i18n="expYearsDesc" class="text-xs text-slate-300 leading-relaxed">
+                                لە ساڵی ٢٠١٠ـەوە متمانەی هەزاران کڕیار و گەشتیارمان بەدەستهێناوە بەهۆی پاکوخاوێنی و تامی ناوازەی ماسییەکانمان.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-6">
+                        <div class="glass-card rounded-3xl p-6 border border-[#ff6b00]/30">
+                            <div class="w-11 h-11 rounded-2xl bg-[#ff6b00]/20 text-[#ff6b00] flex items-center justify-center text-xl mb-3">
+                                <i class="fa-solid fa-water"></i>
+                            </div>
+                            <h3 data-i18n="riverWaterTitle" class="text-base font-extrabold text-white mb-1">ئاوی سازگاری ڕووبار</h3>
+                            <p data-i18n="riverWaterDesc" class="text-xs text-slate-300 leading-relaxed">
+                                حەوزەکانمان ڕاستەوخۆ لە ئاوی سارد و پاکژ و بەردەوامی ڕووبارەکانی چۆمان سوودمەند دەبن، ئەمەش وا دەکات گۆشتی ماسییەکان بێ بۆن و زۆر بەتام بێت.
+                            </p>
+                        </div>
+                        <div class="rounded-3xl overflow-hidden border border-white/10 shadow-xl h-56">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x400/0b2532/ff6b00?text=Fresh+Fish'"
+                                 alt="Live Fresh Fish" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Story & Details -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#30d62c]/15 text-[#30d62c] text-xs font-bold">
+                        <i class="fa-solid fa-award"></i>
+                        <span data-i18n="aboutBadge">چیرۆکی سەرکەوتنی ئێمە</span>
+                    </div>
+                    <h2 data-i18n="aboutHeading" class="text-3xl sm:text-4xl font-black text-white leading-snug">
+                        بۆچی هەوارگەی مام غەریب یەکەمین هەڵبژاردەی ئارەزوومەندانی ماسییە؟
+                    </h2>
+                    <p data-i18n="aboutBody" class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                        هەوارگەی مام غەریب لە ساڵی ٢٠١٠ لە ناوچەیەکی شاخاوی دڵڕفێن لەسەر ڕووبار لە قەزای چۆمان (ڕێگای گشتی حاجی ئۆمەران - سەرووی گوندی دەربەند) دامەزراوە. ئێمە تەنها شوێنێکی فرۆشتنی ماسی نین، بەڵکو ئەزموونێکی تەواوین لە تێکەڵکردنی سروشتی پاک و خواردنی تەندروست.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-[#30d62c]/20 text-[#30d62c] flex items-center justify-center shrink-0 mt-1">
+                                <i class="fa-solid fa-check-double"></i>
+                            </div>
+                            <div>
+                                <h4 data-i18n="feat1Title" class="font-bold text-white text-base">ماسی زیندوو و ١٠٠٪ فرێش</h4>
+                                <p data-i18n="feat1Desc" class="text-sm text-slate-400">لە کاتی داواکردندا ماسی زیندوو لە حەوزەکان دەردەهێنرێت و بەپێی خواستی ئێوە پاک دەکرێت یان دەبرژێنرێت.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-[#ff6b00]/20 text-[#ff6b00] flex items-center justify-center shrink-0 mt-1">
+                                <i class="fa-solid fa-mountain-sun"></i>
+                            </div>
+                            <div>
+                                <h4 data-i18n="feat2Title" class="font-bold text-white text-base">کەشێکی خێزانی و گەشتیاری لەسەر ڕووبار</h4>
+                                <p data-i18n="feat2Desc" class="text-sm text-slate-400">چێشتخانەکەمان دەکەوێتە سەر ڕووبار و لە ناو دیمەنی شاخاوی، شوێنێکی نموونەییە بۆ خێزان و میوانە بەڕێزەکان.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center shrink-0 mt-1">
+                                <i class="fa-solid fa-motorcycle"></i>
+                            </div>
+                            <div>
+                                <h4 data-i18n="feat3Title" class="font-bold text-white text-base">گەیاندنی خێرا و پارێزراو</h4>
+                                <p data-i18n="feat3Desc" class="text-sm text-slate-400">بەرهەمەکانمان بە پاککراوی یان برژاوی بە باشترین شێوە دەگەیەنینە دەستتان.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fresh Fish Showcase Section -->
+    <section id="fish-products" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span data-i18n="fishSecBadge" class="inline-block px-4 py-1.5 rounded-full bg-[#ff6b00]/15 text-[#ff6b00] text-xs font-bold border border-[#ff6b00]/30">
+                    بەرهەمە فرێشەکانمان
+                </span>
+                <h2 data-i18n="fishSecTitle" class="text-3xl sm:text-5xl font-black text-white">
+                    باشترین جۆرەکانی ماسی فرێش
+                </h2>
+                <p data-i18n="fishSecSub" class="text-slate-300 text-sm sm:text-base">
+                    سێ جۆری نایاب و پڕ خواستمان هەیە کە لە ئاوی سارد و سازگاری کوێستانەکانی چۆمان گەورە دەبن. دەتوانن بە فرێشی (پاککراو) یان بە برژاوی لە چێشتخانەکەمان داوای بکەن.
+                </p>
+            </div>
+
+            <!-- 3 Fish Cards Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Carp ('carp.jpg') -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-[#30d62c]/60 transition-all duration-300 group flex flex-col justify-between shadow-2xl">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-riverDark">
+                            <img src="carp.jpg" 
+                                 onerror="this.onerror=null; this.src='https://placehold.co/800x550/0b2532/30d62c?text=Fresh+Carp';"
+                                 alt="Carp Fish" 
+                                 class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-riverDark via-riverDark/20 to-transparent"></div>
+                            <span data-i18n="carpBadge" class="absolute top-4 right-4 bg-[#30d62c] text-riverDark text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg">
+                                زیندوو و فرێش
+                            </span>
+                            <div class="absolute bottom-3 right-4">
+                                <span data-i18n="carpTag" class="text-xs text-slate-300 bg-black/50 backdrop-blur-md px-3 py-1 rounded-lg">
+                                    تایبەت بە برژاندن و مەسگوف
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 data-i18n="carpTitle" class="text-2xl font-black text-white group-hover:text-[#30d62c] transition-colors">
+                                    ماسی کاڕب
+                                </h3>
+                                <span class="text-xs font-bold text-slate-400 bg-white/5 px-2.5 py-1 rounded-md">Fresh Carp</span>
+                            </div>
+                            <p data-i18n="carpDesc" class="text-slate-300 text-sm leading-relaxed">
+                                ماسی کاڕبی ڕەسەن و فرێش کە لە ئاوی ڕووباردا بەخێوکراوە؛ گۆشتێکی پڕ، نەرم و زۆر بەتامی هەیە و باشترین هەڵبژاردەیە بۆ برژاندن لەسەر خەڵوز و مەسگوف.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-1">
+                                <span class="text-xs bg-white/5 text-slate-200 px-3 py-1 rounded-lg border border-white/10">
+                                    <i class="fa-solid fa-check text-[#30d62c] mx-1"></i> <span data-i18n="tagCleaned">پاککراو و ئامادە</span>
+                                </span>
+                                <span class="text-xs bg-white/5 text-slate-200 px-3 py-1 rounded-lg border border-white/10">
+                                    <i class="fa-solid fa-fire text-[#ff6b00] mx-1"></i> <span data-i18n="tagGrilled">برژاو لە چێشتخانە</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0">
+                        <button onclick="selectFishForOrder('carp')" class="w-full py-3.5 px-4 rounded-2xl bg-white/10 hover:bg-[#30d62c] text-white hover:text-riverDark font-bold text-sm transition-all flex items-center justify-center gap-2 border border-white/10 hover:border-[#30d62c]">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span data-i18n="carpOrderBtn">داواکردنی ماسی کاڕب</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Orange-fleshed Salmon -->
+                <div class="glass-card rounded-3xl overflow-hidden border-2 border-[#ff6b00]/50 hover:border-[#ff6b00] transition-all duration-300 group flex flex-col justify-between shadow-2xl shadow-[#ff6b00]/10 relative">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-riverDark">
+                            <img src="https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?auto=format&fit=crop&w=900&q=85" 
+                                 onerror="this.src='https://placehold.co/800x550/0b2532/ff6b00?text=Orange+Salmon'"
+                                 alt="Orange Salmon" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-riverDark via-riverDark/20 to-transparent"></div>
+                            <span data-i18n="orangeBadge" class="absolute top-4 right-4 bg-[#ff6b00] text-white text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg">
+                                پڕخواستترین • نایاب
+                            </span>
+                            <div class="absolute bottom-3 right-4">
+                                <span data-i18n="orangeTag" class="text-xs text-slate-200 bg-black/50 backdrop-blur-md px-3 py-1 rounded-lg">
+                                    دەوڵەمەند بە ئۆمێگا ٣
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 data-i18n="orangeTitle" class="text-2xl font-black text-white group-hover:text-[#ff6b00] transition-colors">
+                                    سەلەموونی گۆشت پڕتەقاڵی
+                                </h3>
+                            </div>
+                            <p data-i18n="orangeDesc" class="text-slate-300 text-sm leading-relaxed">
+                                سەلەموونی کوێستانیی گۆشت پڕتەقاڵی کە لە ئاوی سارد و سازگاری چۆمان پەروەردە کراوە. تامێکی شاهانە و ڕەنگێکی سروشتی سەرنجڕاکێشی هەیە و زۆر تەندروستە.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-1">
+                                <span class="text-xs bg-white/5 text-slate-200 px-3 py-1 rounded-lg border border-white/10">
+                                    <i class="fa-solid fa-check text-[#30d62c] mx-1"></i> <span data-i18n="tagPondFresh">فرێشی حەوز</span>
+                                </span>
+                                <span class="text-xs bg-white/5 text-slate-200 px-3 py-1 rounded-lg border border-white/10">
+                                    <i class="fa-solid fa-fire text-[#ff6b00] mx-1"></i> <span data-i18n="tagGrilledFillet">برژاو یان فیلێ</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0">
+                        <button onclick="selectFishForOrder('orange')" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-l from-[#ff6b00] to-[#ff8524] hover:from-[#e66000] hover:to-[#ff6b00] text-white font-bold text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#ff6b00]/25">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span data-i18n="orangeOrderBtn">داواکردنی سەلەموونی پڕتەقاڵی</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: White-fleshed Salmon -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-white/10 hover:border-sky-400/60 transition-all duration-300 group flex flex-col justify-between shadow-2xl">
+                    <div>
+                        <div class="relative h-64 overflow-hidden bg-riverDark">
+                            <img src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=900&q=85" 
+                                 onerror="this.src='https://placehold.co/800x550/0b2532/38bdf8?text=White+Salmon'"
+                                 alt="White Salmon" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-riverDark via-riverDark/20 to-transparent"></div>
+                            <span data-i18n="whiteBadge" class="absolute top-4 right-4 bg-sky-400 text-riverDark text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg">
+                                ئاوی ساردی شاخاوی
+                            </span>
+                            <div class="absolute bottom-3 right-4">
+                                <span data-i18n="whiteTag" class="text-xs text-slate-300 bg-black/50 backdrop-blur-md px-3 py-1 rounded-lg">
+                                    گۆشتی ناسک و کەم چەوری
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 data-i18n="whiteTitle" class="text-2xl font-black text-white group-hover:text-sky-400 transition-colors">
+                                    سەلەموونی گۆشت سپی
+                                </h3>
+                            </div>
+                            <p data-i18n="whiteDesc" class="text-slate-300 text-sm leading-relaxed">
+                                جۆرێکی تایبەتی سەلەموون کە گۆشتێکی سپی، سووک و زۆر ناسکی هەیە. بەهۆی ئاوی ساردی ڕووبارەوە تامێکی پاک و بێ هاوتای هەیە بۆ هەموو شێوازەکانی لێنان و برژاندن.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-1">
+                                <span class="text-xs bg-white/5 text-slate-200 px-3 py-1 rounded-lg border border-white/10">
+                                    <i class="fa-solid fa-check text-[#30d62c] mx-1"></i> <span data-i18n="tagFreshCleaned">پاککراوی فرێش</span>
+                                </span>
+                                <span class="text-xs bg-white/5 text-slate-200 px-3 py-1 rounded-lg border border-white/10">
+                                    <i class="fa-solid fa-fire text-[#ff6b00] mx-1"></i> <span data-i18n="tagGrilledFried">برژاو و سوورکراوە</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 pt-0">
+                        <button onclick="selectFishForOrder('white')" class="w-full py-3.5 px-4 rounded-2xl bg-white/10 hover:bg-sky-400 text-white hover:text-riverDark font-bold text-sm transition-all flex items-center justify-center gap-2 border border-white/10 hover:border-sky-400">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span data-i18n="whiteOrderBtn">داواکردنی سەلەموونی گۆشت سپی</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gradient-to-b from-riverDeep/40 to-riverDark border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span data-i18n="servSecBadge" class="text-xs font-bold text-[#30d62c] uppercase tracking-wider">خزمەتگوزارییەکانمان</span>
+                <h2 data-i18n="servSecTitle" class="text-3xl sm:text-4xl font-black text-white mt-2">
+                    چێشتخانەی سەر ڕووبار و گەیاندنی خێرا
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Service 1: Restaurant -->
+                <div class="glass-card rounded-3xl p-8 border border-[#30d62c]/30 relative overflow-hidden group">
+                    <div class="absolute -left-10 -bottom-10 w-44 h-44 bg-[#30d62c]/10 rounded-full blur-2xl group-hover:bg-[#30d62c]/20 transition-all"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-[#30d62c]/20 text-[#30d62c] flex items-center justify-center text-2xl mb-6 border border-[#30d62c]/30">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3 data-i18n="restCardTitle" class="text-2xl font-black text-white mb-3">چێشتخانەی ماسی هەوارگەی مام غەریب</h3>
+                    <p data-i18n="restCardDesc" class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                        لە کەشێکی فێنک و شاخاوی و بە دیار دەنگی خوڕەی ڕووبارەوە، بەتامترین ماسی برژاوی فرێش لەگەڵ زەڵاتە، سەموونی گەرم و خواردنەوەکان پێشکەش دەکەین. شوێنی تایبەتمان بۆ خێزان و گرووپە گەشتیارییەکان ئامادەیە.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-200 mb-6">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-[#30d62c]"></i>
+                            <span data-i18n="restPoint1">هەڵبژاردنی ماسییەکە بە زیندوویی لەلایەن خۆتەوە</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-[#30d62c]"></i>
+                            <span data-i18n="restPoint2">دانیشتنی ناو سروشت و سەر ڕووبار</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-[#30d62c]"></i>
+                            <span data-i18n="restPoint3">پێشوازی لە خێزان و میوانان بە درێژایی هەفتە</span>
+                        </li>
+                    </ul>
+                    <a href="#order-now" onclick="selectServiceType('table')" class="inline-flex items-center gap-2 text-[#30d62c] font-bold hover:underline">
+                        <span data-i18n="restCardCta">حجزکردنی مێز لە چێشتخانە</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2: Delivery -->
+                <div class="glass-card rounded-3xl p-8 border border-[#ff6b00]/30 relative overflow-hidden group">
+                    <div class="absolute -left-10 -bottom-10 w-44 h-44 bg-[#ff6b00]/10 rounded-full blur-2xl group-hover:bg-[#ff6b00]/20 transition-all"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-[#ff6b00]/20 text-[#ff6b00] flex items-center justify-center text-2xl mb-6 border border-[#ff6b00]/30">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 data-i18n="delivCardTitle" class="text-2xl font-black text-white mb-3">خزمەتگوزاری گەیاندن (Delivery)</h3>
+                    <p data-i18n="delivCardDesc" class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                        ئەگەر دەتەوێت لە ماڵەوە یان لە سەیران چێژ لە تامی ماسییەکانی هەوارگەی مام غەریب وەربگریت، خزمەتگوزاری گەیاندنمان هەیە! ماسییەکان بە پاککراوی و فرێشی یان بە برژاوی دەگەیەنینە دەستتان.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-200 mb-6">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-[#ff6b00]"></i>
+                            <span data-i18n="delivPoint1">گەیاندنی ماسی فرێش و پاککراو بە پێی کێش</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-[#ff6b00]"></i>
+                            <span data-i18n="delivPoint2">گەیاندنی ماسی برژاو بە گەرمی و پاکوخاوێنی</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-check text-[#ff6b00]"></i>
+                            <span data-i18n="delivPoint3">داواکردنی ئاسان بە یەک کلیک لە ڕێگەی وەتسئاپ</span>
+                        </li>
+                    </ul>
+                    <a href="#order-now" onclick="selectServiceType('delivery')" class="inline-flex items-center gap-2 text-[#ff6b00] font-bold hover:underline">
+                        <span data-i18n="delivCardCta">داواکردنی گەیاندن ئێستا</span>
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Order & Contact Section -->
+    <section id="order-now" class="py-24 relative">
+        <div id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-card rounded-[2rem] p-6 sm:p-12 border border-white/15 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-96 h-96 bg-[#30d62c]/10 rounded-full blur-[120px] pointer-events-none"></div>
+                <div class="absolute bottom-0 left-0 w-96 h-96 bg-[#ff6b00]/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+                <div class="grid lg:grid-cols-12 gap-10 relative z-10">
+                    
+                    <!-- Left Column: Direct Contact Info -->
+                    <div class="lg:col-span-5 space-y-6 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-xs font-bold text-white">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#30d62c] animate-ping"></span>
+                                <span data-i18n="contactBadge">ئامادەین بۆ پێشوازی و داواکارییەکانتان</span>
+                            </div>
+                            <h2 data-i18n="contactHeading" class="text-3xl sm:text-4xl font-black text-white leading-tight">
+                                پەیوەندیمان پێوە بکە یان لە وەتسئاپ داوای بکە
+                            </h2>
+                            <p data-i18n="contactSub" class="text-slate-300 text-sm leading-relaxed">
+                                بۆ داواکردنی ماسی فرێش، گەیاندن، یان حجزکردنی شوێن لە چێشتخانەکەمان لەسەر ڕووبار، دەتوانن ڕاستەوخۆ پەیوەندی بکەن یان نامەمان بۆ بنێرن.
+                            </p>
+                        </div>
+
+                        <!-- Address Box -->
+                        <div class="bg-riverDark/80 rounded-2xl p-5 border border-white/10 space-y-2">
+                            <div class="flex items-center gap-2.5 text-[#ff6b00] font-bold text-sm">
+                                <i class="fa-solid fa-map-location-dot text-lg"></i>
+                                <span data-i18n="addrTitle">ناونیشانی هەوارگەی مام غەریب:</span>
+                            </div>
+                            <p data-i18n="addrLine1" class="text-white font-semibold text-base">
+                                چۆمان - ڕێگای گشتی حاجی ئۆمەران، سەرووی گوندی دەربەند
+                            </p>
+                            <p data-i18n="addrLine2" class="text-xs text-slate-400">
+                                ناوچەیەکی شاخاوی دڵڕفێن لەسەر ڕووبار
+                            </p>
+                        </div>
+
+                        <!-- Direct Phone & WhatsApp Cards -->
+                        <div class="space-y-3">
+                            <p data-i18n="phonesLabel" class="text-xs font-bold text-slate-400">ژمارە مۆبایل و وەتسئاپی ڕاستەوخۆ:</p>
+                            
+                            <!-- Number 1: 07501335292 -->
+                            <div class="bg-riverDark/90 rounded-2xl p-4 border border-[#30d62c]/30 flex flex-wrap items-center justify-between gap-3">
+                                <div>
+                                    <span data-i18n="line1Label" class="text-[11px] text-slate-400 block">هێڵی یەکەم (کۆڕەک)</span>
+                                    <a href="tel:07501335292" dir="ltr" class="text-lg font-black text-white hover:text-[#30d62c] transition-colors">
+                                        0750 133 5292
+                                    </a>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <a href="tel:07501335292" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5 transition-colors">
+                                        <i class="fa-solid fa-phone"></i> <span data-i18n="btnCall">پەیوەندی</span>
+                                    </a>
+                                    <button type="button" onclick="openQuickWhatsApp('9647501335292')"
+                                       class="px-3.5 py-2 rounded-xl bg-[#30d62c] hover:bg-[#28b824] text-riverDark text-xs font-extrabold flex items-center gap-1.5 transition-colors shadow-md shadow-[#30d62c]/20">
+                                        <i class="fa-brands fa-whatsapp text-base"></i> <span data-i18n="btnWhatsapp">وەتسئاپ</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Number 2: 07734409214 -->
+                            <div class="bg-riverDark/90 rounded-2xl p-4 border border-[#ff6b00]/30 flex flex-wrap items-center justify-between gap-3">
+                                <div>
+                                    <span data-i18n="line2Label" class="text-[11px] text-slate-400 block">هێڵی دووەم (ئاسیاسێڵ)</span>
+                                    <a href="tel:07734409214" dir="ltr" class="text-lg font-black text-white hover:text-[#ff6b00] transition-colors">
+                                        0773 440 9214
+                                    </a>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <a href="tel:07734409214" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5 transition-colors">
+                                        <i class="fa-solid fa-phone"></i> <span data-i18n="btnCall">پەیوەندی</span>
+                                    </a>
+                                    <button type="button" onclick="openQuickWhatsApp('9647734409214')"
+                                       class="px-3.5 py-2 rounded-xl bg-[#ff6b00] hover:bg-[#e05e00] text-white text-xs font-extrabold flex items-center gap-1.5 transition-colors shadow-md shadow-[#ff6b00]/20">
+                                        <i class="fa-brands fa-whatsapp text-base"></i> <span data-i18n="btnWhatsapp">وەتسئاپ</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Smart Interactive WhatsApp Order Builder -->
+                    <div class="lg:col-span-7 bg-riverDark/85 rounded-3xl p-6 sm:p-8 border border-white/10">
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <h3 data-i18n="formTitle" class="text-xl sm:text-2xl font-black text-white">فۆڕمی داواکاری خێرا بۆ وەتسئاپ</h3>
+                                <p data-i18n="formSub" class="text-xs text-slate-400 mt-1">جۆری ماسی و شێوازەکەی هەڵبژێرە و ڕاستەوخۆ بینێرە بۆ وەتسئاپی هەوارگە</p>
+                            </div>
+                            <div class="w-11 h-11 rounded-2xl bg-[#30d62c]/20 text-[#30d62c] flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                        </div>
+
+                        <form id="whatsapp-order-form" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label data-i18n="lblName" class="block text-xs font-bold text-slate-300 mb-1.5">ناوی بەڕێزتان</label>
+                                    <input type="text" id="customer-name" placeholder="بۆ نموونە: هێمن ئەحمەد" 
+                                           class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-[#30d62c] text-sm">
+                                </div>
+                                <div>
+                                    <label data-i18n="lblService" class="block text-xs font-bold text-slate-300 mb-1.5">جۆری خزمەتگوزاری</label>
+                                    <select id="service-type" class="w-full px-4 py-3 rounded-xl bg-riverDeep border border-white/15 text-white focus:outline-none focus:border-[#30d62c] text-sm">
+                                        <option value="delivery" data-i18n="optDelivery">داواکردنی گەیاندن (Delivery)</option>
+                                        <option value="table" data-i18n="optTable">حجزکردنی مێز لە چێشتخانە</option>
+                                        <option value="pickup" data-i18n="optPickup">هاتن و بردنەوەی ماسی فرێش</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label data-i18n="lblFish" class="block text-xs font-bold text-slate-300 mb-1.5">جۆری ماسی هەڵبژێرە</label>
+                                    <select id="fish-type" class="w-full px-4 py-3 rounded-xl bg-riverDeep border border-white/15 text-white focus:outline-none focus:border-[#ff6b00] text-sm">
+                                        <option value="orange" data-i18n="optOrange">سەلەموونی گۆشت پڕتەقاڵی</option>
+                                        <option value="carp" data-i18n="optCarp">ماسی کاڕب (Fresh Carp)</option>
+                                        <option value="white" data-i18n="optWhite">سەلەموونی گۆشت سپی</option>
+                                        <option value="mixed" data-i18n="optMixed">تێکەڵ (زیاتر لە جۆرێک)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label data-i18n="lblPrep" class="block text-xs font-bold text-slate-300 mb-1.5">شێوازی ئامادەکردن</label>
+                                    <select id="prep-type" class="w-full px-4 py-3 rounded-xl bg-riverDeep border border-white/15 text-white focus:outline-none focus:border-[#ff6b00] text-sm">
+                                        <option value="grilled" data-i18n="optGrilled">برژاو و ئامادە بۆ خواردن</option>
+                                        <option value="cleaned" data-i18n="optCleaned">فرێش و پاککراو (کاڵ)</option>
+                                        <option value="live" data-i18n="optLive">بە زیندوویی</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label data-i18n="lblNotes" class="block text-xs font-bold text-slate-300 mb-1.5">بڕ (کیلۆ یان ژمارە) و تێبینی یان ناونیشانی گەیاندن</label>
+                                <textarea id="order-notes" rows="3" placeholder="بۆ نموونە: ٣ کیلۆ سەلەموونی گۆشت پڕتەقاڵی برژاو، گەیاندن بۆ ناو سەنتەری چۆمان..." 
+                                          class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-[#30d62c] text-sm"></textarea>
+                            </div>
+
+                            <!-- Send Buttons to Either WhatsApp Number -->
+                            <div class="grid sm:grid-cols-2 gap-3 pt-2">
+                                <button type="button" onclick="sendWhatsAppOrder('9647501335292')" 
+                                        class="w-full py-3.5 px-4 rounded-2xl bg-[#30d62c] hover:bg-[#28ba24] text-riverDark font-extrabold text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#30d62c]/20">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span data-i18n="sendBtn1">ناردن بۆ 07501335292</span>
+                                </button>
+                                <button type="button" onclick="sendWhatsAppOrder('9647734409214')" 
+                                        class="w-full py-3.5 px-4 rounded-2xl bg-[#ff6b00] hover:bg-[#e56000] text-white font-extrabold text-sm transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#ff6b00]/20">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span data-i18n="sendBtn2">ناردن بۆ 07734409214</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#041016] border-t border-white/10 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="bg-white p-2.5 rounded-xl shadow-md flex items-center justify-center shrink-0">
+                            <img src="logo.jpg" 
+                                 onerror="this.onerror=null; this.src='https://placehold.co/220x160/ffffff/000000?text=HAWARGAY+MAM+GHARIB';"
+                                 alt="HAWARGAY MAM GHARIB RESORT & FISH RESTAURANT" 
+                                 class="h-20 w-auto max-w-[170px] object-contain block">
+                        </div>
+                        <div>
+                            <h3 data-i18n="brandName" class="text-xl font-black text-white">هەوارگەی مام غەریب</h3>
+                            <p data-i18n="footerEst" class="text-xs text-[#30d62c]">لە ساڵی ٢٠١٠ـەوە لە خزمەتتانداین</p>
+                        </div>
+                    </div>
+                    <p data-i18n="footerAbout" class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        باشترین ماسی فرێش (کاڕب، سەلەموونی گۆشت پڕتەقاڵی، سەلەموونی گۆشت سپی) لە ئاوی سازگاری کوێستان و چێشتخانەی سەر ڕووبار لە چۆمان.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-3">
+                    <h4 data-i18n="footerLinksTitle" class="text-base font-bold text-white">بەشەکانی وێبسایت</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#home" data-i18n="navHome" class="hover:text-[#30d62c] transition-colors">سەرەتا</a></li>
+                        <li><a href="#about" data-i18n="navAbout" class="hover:text-[#30d62c] transition-colors">دەربارەمان</a></li>
+                        <li><a href="#fish-products" data-i18n="navFish" class="hover:text-[#30d62c] transition-colors">بەرهەمەکانی ماسی</a></li>
+                        <li><a href="#services" data-i18n="navServices" class="hover:text-[#30d62c] transition-colors">چێشتخانە و گەیاندن</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="space-y-3">
+                    <h4 data-i18n="footerContactTitle" class="text-base font-bold text-white">ناونیشان و پەیوەندی</h4>
+                    <p class="text-sm text-slate-400 flex items-start gap-2">
+                        <i class="fa-solid fa-location-dot text-[#ff6b00] mt-1"></i>
+                        <span data-i18n="topAddress">چۆمان - ڕێگای گشتی حاجی ئۆمەران، سەرووی گوندی دەربەند</span>
+                    </p>
+                    <div class="flex flex-col gap-1.5 text-sm font-bold pt-1">
+                        <a href="tel:07501335292" dir="ltr" class="text-[#30d62c] hover:underline w-fit">0750 133 5292</a>
+                        <a href="tel:07734409214" dir="ltr" class="text-[#ff6b00] hover:underline w-fit">0773 440 9214</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p data-i18n="copyright">© ٢٠٢٦ هەوارگەی مام غەریب. هەموو مافەکان پارێزراون.</p>
+                <p data-i18n="footerTagline">ماسی فرێش • چێشتخانە • گەیاندن | چۆمان</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Action Button -->
+    <button type="button" onclick="openQuickWhatsApp('9647501335292')"
+       aria-label="WhatsApp"
+       class="fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#30d62c] hover:bg-[#28b824] text-riverDark shadow-2xl shadow-[#30d62c]/40 flex items-center justify-center text-3xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </button>
+
+    <!-- Custom Toast Notification Box -->
+    <div id="toast-box" class="fixed bottom-6 right-6 z-50 hidden glass-card border border-[#30d62c] px-5 py-3.5 rounded-2xl shadow-2xl text-sm text-white flex items-center gap-3">
+        <i class="fa-solid fa-circle-check text-[#30d62c] text-lg"></i>
+        <span id="toast-message">داواکارییەکەت ئامادەکرا بۆ وەتسئاپ!</span>
+    </div>
+
+    <!-- Interactive Multilingual & Order JavaScript -->
+    <script>
+        let currentLang = 'ku';
+
+        // Complete Dictionary for Kurdish (ku), Arabic (ar), and English (en)
+        const translations = {
+            ku: {
+                pageTitle: "هەوارگەی مام غەریب | ماسی فرێش و چێشتخانە لە ساڵی ٢٠١٠ـەوە",
+                topAddress: "چۆمان - ڕێگای گشتی حاجی ئۆمەران، سەرووی گوندی دەربەند",
+                brandName: "هەوارگەی مام غەریب",
+                brandSub: "ماسی فرێش و چێشتخانە • لە ساڵی ٢٠١٠ـەوە",
+                navHome: "سەرەتا",
+                navAbout: "دەربارەمان",
+                navFish: "بەرهەمەکانی ماسی",
+                navServices: "چێشتخانە و گەیاندن",
+                navContact: "ناونیشان و پەیوەندی",
+                navOrderBtn: "داواکردنی خێرا",
+                mobileOrderBtn: "داواکردن لە ڕێگەی وەتسئاپ",
+                heroBadge: "لە ساڵی ٢٠١٠ـەوە لەگەڵتانین • زیاتر لە ١٦ ساڵ ئەزموون",
+                heroTitle: "هەوارگەی مام غەریب",
+                heroSubtitle: "تامی ڕەسەنی ماسی فرێش لە باوەشی سروشت و سەر ڕووبار",
+                heroDesc: "لە دڵی ناوچە شاخاوییە دڵڕفێنەکانی چۆمان و لەسەر ئاوی سازگار و ساردی ڕووبار، باشترین جۆرەکانی ماسی (کاڕب، سەلەموونی گۆشت پڕتەقاڵی، و سەلەموونی گۆشت سپی) بەخێودەکەین و بە فرێشترین شێوە لە چێشتخانەکەمان یان بە گەیاندن پێشکەشتانی دەکەین.",
+                heroBtnFish: "بینینی جۆرەکانی ماسی",
+                heroBtnOrder: "داواکردن و حجزکردن",
+                stat1Val: "٢٠١٠",
+                stat1Label: "ساڵی دامەزراندن",
+                stat2Val: "٪١٠٠",
+                stat2Label: "ماسی فرێش و زیندوو",
+                stat3Val: "سەر ڕووبار",
+                stat3Label: "کەشێکی شاخاوی و ئارام",
+                cardOverlayTop: "ئاوی سازگاری کوێستان",
+                cardOverlayBottom: "تامێکی بێ وێنە و تەندروست",
+                miniRestTitle: "چێشتخانەی ماسی",
+                miniRestSub: "دانیشتنی ناو سروشت",
+                miniDelivTitle: "خزمەتگوزاری گەیاندن",
+                miniDelivSub: "بە فرێشی دەگاتە دەستت",
+                expYearsTitle: "ساڵ ئەزموون لە بەخێوکردن و برژاندنی ماسی",
+                expYearsDesc: "لە ساڵی ٢٠١٠ـەوە متمانەی هەزاران کڕیار و گەشتیارمان بەدەستهێناوە بەهۆی پاکوخاوێنی و تامی ناوازەی ماسییەکانمان.",
+                riverWaterTitle: "ئاوی سازگاری ڕووبار",
+                riverWaterDesc: "حەوزەکانمان ڕاستەوخۆ لە ئاوی سارد و پاکژ و بەردەوامی ڕووبارەکانی چۆمان سوودمەند دەبن، ئەمەش وا دەکات گۆشتی ماسییەکان بێ بۆن و زۆر بەتام بێت.",
+                aboutBadge: "چیرۆکی سەرکەوتنی ئێمە",
+                aboutHeading: "بۆچی هەوارگەی مام غەریب یەکەمین هەڵبژاردەی ئارەزوومەندانی ماسییە؟",
+                aboutBody: "هەوارگەی مام غەریب لە ساڵی ٢٠١٠ لە ناوچەیەکی شاخاوی دڵڕفێن لەسەر ڕووبار لە قەزای چۆمان (ڕێگای گشتی حاجی ئۆمەران - سەرووی گوندی دەربەند) دامەزراوە. ئێمە تەنها شوێنێکی فرۆشتنی ماسی نین، بەڵکو ئەزموونێکی تەواوین لە تێکەڵکردنی سروشتی پاک و خواردنی تەندروست.",
+                feat1Title: "ماسی زیندوو و ١٠٠٪ فرێش",
+                feat1Desc: "لە کاتی داواکردندا ماسی زیندوو لە حەوزەکان دەردەهێنرێت و بەپێی خواستی ئێوە پاک دەکرێت یان دەبرژێنرێت.",
+                feat2Title: "کەشێکی خێزانی و گەشتیاری لەسەر ڕووبار",
+                feat2Desc: "چێشتخانەکەمان دەکەوێتە سەر ڕووبار و لە ناو دیمەنی شاخاوی، شوێنێکی نموونەییە بۆ خێزان و میوانە بەڕێزەکان.",
+                feat3Title: "گەیاندنی خێرا و پارێزراو",
+                feat3Desc: "بەرهەمەکانمان بە پاککراوی یان برژاوی بە باشترین شێوە دەگەیەنینە دەستتان.",
+                fishSecBadge: "بەرهەمە فرێشەکانمان",
+                fishSecTitle: "باشترین جۆرەکانی ماسی فرێش",
+                fishSecSub: "سێ جۆری نایاب و پڕ خواستمان هەیە کە لە ئاوی سارد و سازگاری کوێستانەکانی چۆمان گەورە دەبن. دەتوانن بە فرێشی (پاککراو) یان بە برژاوی لە چێشتخانەکەمان داوای بکەن.",
+                carpBadge: "زیندوو و فرێش",
+                carpTag: "تایبەت بە برژاندن و مەسگوف",
+                carpTitle: "ماسی کاڕب",
+                carpDesc: "ماسی کاڕبی ڕەسەن و فرێش کە لە ئاوی ڕووباردا بەخێوکراوە؛ گۆشتێکی پڕ، نەرم و زۆر بەتامی هەیە و باشترین هەڵبژاردەیە بۆ برژاندن لەسەر خەڵوز و مەسگوف.",
+                tagCleaned: "پاککراو و ئامادە",
+                tagGrilled: "برژاو لە چێشتخانە",
+                carpOrderBtn: "داواکردنی ماسی کاڕب",
+                orangeBadge: "پڕخواستترین • نایاب",
+                orangeTag: "دەوڵەمەند بە ئۆمێگا ٣",
+                orangeTitle: "سەلەموونی گۆشت پڕتەقاڵی",
+                orangeDesc: "سەلەموونی کوێستانیی گۆشت پڕتەقاڵی کە لە ئاوی سارد و سازگاری چۆمان پەروەردە کراوە. تامێکی شاهانە و ڕەنگێکی سروشتی سەرنجڕاکێشی هەیە و زۆر تەندروستە.",
+                tagPondFresh: "فرێشی حەوز",
+                tagGrilledFillet: "برژاو یان فیلێ",
+                orangeOrderBtn: "داواکردنی سەلەموونی پڕتەقاڵی",
+                whiteBadge: "ئاوی ساردی شاخاوی",
+                whiteTag: "گۆشتی ناسک و کەم چەوری",
+                whiteTitle: "سەلەموونی گۆشت سپی",
+                whiteDesc: "جۆرێکی تایبەتی سەلەموون کە گۆشتێکی سپی، سووک و زۆر ناسکی هەیە. بەهۆی ئاوی ساردی ڕووبارەوە تامێکی پاک و بێ هاوتای هەیە بۆ هەموو شێوازەکانی لێنان و برژاندن.",
+                tagFreshCleaned: "پاککراوی فرێش",
+                tagGrilledFried: "برژاو و سوورکراوە",
+                whiteOrderBtn: "داواکردنی سەلەموونی گۆشت سپی",
+                servSecBadge: "خزمەتگوزارییەکانمان",
+                servSecTitle: "چێشتخانەی سەر ڕووبار و گەیاندنی خێرا",
+                restCardTitle: "چێشتخانەی ماسی هەوارگەی مام غەریب",
+                restCardDesc: "لە کەشێکی فێنک و شاخاوی و بە دیار دەنگی خوڕەی ڕووبارەوە، بەتامترین ماسی برژاوی فرێش لەگەڵ زەڵاتە، سەموونی گەرم و خواردنەوەکان پێشکەش دەکەین. شوێنی تایبەتمان بۆ خێزان و گرووپە گەشتیارییەکان ئامادەیە.",
+                restPoint1: "هەڵبژاردنی ماسییەکە بە زیندوویی لەلایەن خۆتەوە",
+                restPoint2: "دانیشتنی ناو سروشت و سەر ڕووبار",
+                restPoint3: "پێشوازی لە خێزان و میوانان بە درێژایی هەفتە",
+                restCardCta: "حجزکردنی مێز لە چێشتخانە",
+                delivCardTitle: "خزمەتگوزاری گەیاندن (Delivery)",
+                delivCardDesc: "ئەگەر دەتەوێت لە ماڵەوە یان لە سەیران چێژ لە تامی ماسییەکانی هەوارگەی مام غەریب وەربگریت، خزمەتگوزاری گەیاندنمان هەیە! ماسییەکان بە پاککراوی و فرێشی یان بە برژاوی دەگەیەنینە دەستتان.",
+                delivPoint1: "گەیاندنی ماسی فرێش و پاککراو بە پێی کێش",
+                delivPoint2: "گەیاندنی ماسی برژاو بە گەرمی و پاکوخاوێنی",
+                delivPoint3: "داواکردنی ئاسان بە یەک کلیک لە ڕێگەی وەتسئاپ",
+                delivCardCta: "داواکردنی گەیاندن ئێستا",
+                contactBadge: "ئامادەین بۆ پێشوازی و داواکارییەکانتان",
+                contactHeading: "پەیوەندیمان پێوە بکە یان لە وەتسئاپ داوای بکە",
+                contactSub: "بۆ داواکردنی ماسی فرێش، گەیاندن، یان حجزکردنی شوێن لە چێشتخانەکەمان لەسەر ڕووبار، دەتوانن ڕاستەوخۆ پەیوەندی بکەن یان نامەمان بۆ بنێرن.",
+                addrTitle: "ناونیشانی هەوارگەی مام غەریب:",
+                addrLine1: "چۆمان - ڕێگای گشتی حاجی ئۆمەران، سەرووی گوندی دەربەند",
+                addrLine2: "ناوچەیەکی شاخاوی دڵڕفێن لەسەر ڕووبار",
+                phonesLabel: "ژمارە مۆبایل و وەتسئاپی ڕاستەوخۆ:",
+                line1Label: "هێڵی یەکەم (کۆڕەک)",
+                line2Label: "هێڵی دووەم (ئاسیاسێڵ)",
+                btnCall: "پەیوەندی",
+                btnWhatsapp: "وەتسئاپ",
+                formTitle: "فۆڕمی داواکاری خێرا بۆ وەتسئاپ",
+                formSub: "جۆری ماسی و شێوازەکەی هەڵبژێرە و ڕاستەوخۆ بینێرە بۆ وەتسئاپی هەوارگە",
+                lblName: "ناوی بەڕێزتان",
+                phName: "بۆ نموونە: هێمن ئەحمەد",
+                lblService: "جۆری خزمەتگوزاری",
+                optDelivery: "داواکردنی گەیاندن (Delivery)",
+                optTable: "حجزکردنی مێز لە چێشتخانە",
+                optPickup: "هاتن و بردنەوەی ماسی فرێش",
+                lblFish: "جۆری ماسی هەڵبژێرە",
+                optOrange: "سەلەموونی گۆشت پڕتەقاڵی",
+                optCarp: "ماسی کاڕب (Fresh Carp)",
+                optWhite: "سەلەموونی گۆشت سپی",
+                optMixed: "تێکەڵ (زیاتر لە جۆرێک)",
+                lblPrep: "شێوازی ئامادەکردن",
+                optGrilled: "برژاو و ئامادە بۆ خواردن",
+                optCleaned: "فرێش و پاککراو (کاڵ)",
+                optLive: "بە زیندوویی",
+                lblNotes: "بڕ (کیلۆ یان ژمارە) و تێبینی یان ناونیشانی گەیاندن",
+                phNotes: "بۆ نموونە: ٣ کیلۆ سەلەموونی گۆشت پڕتەقاڵی برژاو، گەیاندن بۆ ناو سەنتەری چۆمان...",
+                sendBtn1: "ناردن بۆ 07501335292",
+                sendBtn2: "ناردن بۆ 07734409214",
+                footerEst: "لە ساڵی ٢٠١٠ـەوە لە خزمەتتانداین",
+                footerAbout: "باشترین ماسی فرێش (کاڕب، سەلەموونی گۆشت پڕتەقاڵی، سەلەموونی گۆشت سپی) لە ئاوی سازگاری کوێستان و چێشتخانەی سەر ڕووبار لە چۆمان.",
+                footerLinksTitle: "بەشەکانی وێبسایت",
+                footerContactTitle: "ناونیشان و پەیوەندی",
+                copyright: "© ٢٠٢٦ هەوارگەی مام غەریب. هەموو مافەکان پارێزراون.",
+                footerTagline: "ماسی فرێش • چێشتخانە • گەیاندن | چۆمان",
+                toastLang: "زمان گۆڕدرا بۆ کوردی",
+                toastSelected: "هەڵبژێردرا، تکایە زانیارییەکان بنێرە.",
+                toastRedirect: "ئێستا دەگوازرێیتەوە بۆ وەتسئاپ...",
+                waGreeting: "سڵاو هەوارگەی مام غەریب، دەمەوێت داواکارییەک بکەم.",
+                waHeader: "سڵاو هەوارگەی مام غەریب 🐟🌿\nداواکاری نوێ لە وێبسایتەوە:",
+                waName: "👤 ناو",
+                waService: "📌 جۆری خزمەتگوزاری",
+                waFish: "🐟 جۆری ماسی",
+                waPrep: "🔥 شێوازی ئامادەکردن",
+                waNotes: "📝 بڕ و تێبینی",
+                waDefaultGuest: "میوانی بەڕێز",
+                waDefaultNotes: "نییە"
+            },
+            ar: {
+                pageTitle: "مصيف ومطعم مام غريب | أسماك طازجة ومطعم منذ عام ٢٠١٠",
+                topAddress: "چومان - الطريق العام حاجي عمران، فوق قرية دربند",
+                brandName: "مصيف ومطعم مام غريب",
+                brandSub: "أسماك طازجة ومطعم • منذ عام ٢٠١٠",
+                navHome: "الرئيسية",
+                navAbout: "من نحن",
+                navFish: "أنواع الأسماك",
+                navServices: "المطعم والتوصيل",
+                navContact: "العنوان والاتصال",
+                navOrderBtn: "طلب سريع",
+                mobileOrderBtn: "اطلب عبر واتساب",
+                heroBadge: "معكم منذ عام ٢٠١٠ • أكثر من ١٦ عاماً من الخبرة",
+                heroTitle: "مصيف ومطعم مام غريب",
+                heroSubtitle: "المذاق الأصيل للأسماك الطازجة في أحضان الطبيعة وعلى ضفاف النهر",
+                heroDesc: "في قلب المناطق الجبلية الخلابة في چومان وعلى مياه النهر العذبة والباردة، نربي أجود أنواع الأسماك (الكارب، السلمون برتقالي اللحم، والسلمون أبيض اللحم) ونقدمها بأطزج صورة في مطعمنا أو عبر خدمة التوصيل.",
+                heroBtnFish: "تصفح أنواع الأسماك",
+                heroBtnOrder: "الطلب والحجز",
+                stat1Val: "٢٠١٠",
+                stat1Label: "سنة التأسيس",
+                stat2Val: "٪١٠٠",
+                stat2Label: "أسماك طازجة وحية",
+                stat3Val: "على النهر",
+                stat3Label: "أجواء جبلية هادئة",
+                cardOverlayTop: "مياه الجبال العذبة",
+                cardOverlayBottom: "مذاق لا يُضاهى وصحي",
+                miniRestTitle: "مطعم الأسماك",
+                miniRestSub: "جلسات وسط الطبيعة",
+                miniDelivTitle: "خدمة التوصيل",
+                miniDelivSub: "تصلك طازجة وساخنة",
+                expYearsTitle: "عاماً من الخبرة في تربية وشواء الأسماك",
+                expYearsDesc: "منذ عام ٢٠١٠ اكتسبنا ثقة آلاف الزبائن والسياح بفضل النظافة والمذاق الفريد لأسماكنا.",
+                riverWaterTitle: "مياه النهر النقية",
+                riverWaterDesc: "تتغذى أحواضنا مباشرة من مياه أنهار چومان الباردة والنقية، مما يجعل لحم السمك لذيذاً للغاية وخالياً من أي رائحة.",
+                aboutBadge: "قصة نجاحنا",
+                aboutHeading: "لماذا يُعد مصيف ومطعم مام غريب الخيار الأول لعشاق الأسماك؟",
+                aboutBody: "تأسس مصيف ومطعم مام غريب عام ٢٠١٠ في منطقة جبلية ساحرة على ضفاف النهر في قضاء چومان (الطريق العام حاجي عمران - فوق قرية دربند). نحن لسنا مجرد مكان لبيع الأسماك، بل تجربة متكاملة تجمع بين الطبيعة النقية والطعام الصحي.",
+                feat1Title: "أسماك حية وطازجة ١٠٠٪",
+                feat1Desc: "عند الطلب يتم استخراج السمك الحي من الأحواض وتنظيفه أو شواؤه حسب رغبتكم مباشرة.",
+                feat2Title: "أجواء عائلية وسياحية على النهر",
+                feat2Desc: "يقع مطعمنا مباشرة على النهر وسط المناظر الجبلية، وهو مكان مثالي للعائلات والضيوف الكرام.",
+                feat3Title: "توصيل سريع وآمن",
+                feat3Desc: "نوصل منتجاتنا منظفة وطازجة أو مشوية بأفضل تغليف وأسرع وقت.",
+                fishSecBadge: "منتجاتنا الطازجة",
+                fishSecTitle: "أجود أنواع الأسماك الطازجة",
+                fishSecSub: "نقدم لكم ثلاثة أنواع فاخرة تنمو في المياه الجبلية الباردة في چومان. يمكنكم طلبها طازجة ومنظفة أو مشوية في مطعمنا.",
+                carpBadge: "حي وطازج",
+                carpTag: "مثالي للشواء والمسكوف",
+                carpTitle: "سمك الكارب",
+                carpDesc: "سمك الكارب الأصيل والطازج المربى في مياه النهر؛ يتميز بلحم غني وطري ومذاق رائع، وهو الخيار الأفضل للشواء على الفحم والمسكوف.",
+                tagCleaned: "منظف وجاهز",
+                tagGrilled: "مشوي في المطعم",
+                carpOrderBtn: "اطلب سمك الكارب",
+                orangeBadge: "الأكثر طلباً • فاخر",
+                orangeTag: "غني بأوميغا ٣",
+                orangeTitle: "سلمون برتقالي اللحم",
+                orangeDesc: "سلمون جبلي برتقالي اللحم مُربى في مياه چومان الباردة والنقية. يتمتع بمذاق ملكي ولون طبيعي جذاب وقيمة غذائية عالية.",
+                tagPondFresh: "طازج من الحوض",
+                tagGrilledFillet: "مشوي أو فيليه",
+                orangeOrderBtn: "اطلب السلمون البرتقالي",
+                whiteBadge: "مياه جبلية باردة",
+                whiteTag: "لحم طري وقليل الدهون",
+                whiteTitle: "سلمون أبيض اللحم",
+                whiteDesc: "نوع مميز من السلمون بلحم أبيض خفيف وطري للغاية. بفضل مياه النهر الباردة يتمتع بمذاق نقي وفريد يناسب جميع طرق الطهي والشواء.",
+                tagFreshCleaned: "طازج ومنظف",
+                tagGrilledFried: "مشوي ومقلي",
+                whiteOrderBtn: "اطلب السلمون الأبيض",
+                servSecBadge: "خدماتنا",
+                servSecTitle: "مطعم على ضفاف النهر وتوصيل سريع",
+                restCardTitle: "مطعم أسماك مصيف مام غريب",
+                restCardDesc: "في أجواء جبلية منعشة وعلى صوت خرير النهر، نقدم أشهى الأسماك المشوية الطازجة مع السلطات والخبز الحار والمشروبات. تتوفر أماكن مخصصة للعائلات والمجموعات السياحية.",
+                restPoint1: "اختيار السمكة حية بنفسك من الأحواض",
+                restPoint2: "جلسات وسط الطبيعة وعلى ضفاف النهر",
+                restPoint3: "نستقبل العائلات والضيوف طوال أيام الأسبوع",
+                restCardCta: "احجز طاولة في المطعم",
+                delivCardTitle: "خدمة التوصيل (Delivery)",
+                delivCardDesc: "إذا كنت ترغب بالاستمتاع بمذاق أسماك مصيف مام غريب في المنزل أو في النزهة، لدينا خدمة توصيل! نصل إليك بالأسماك منظفة وطازجة أو مشوية وساخنة.",
+                delivPoint1: "توصيل أسماك طازجة ومنظفة حسب الوزن",
+                delivPoint2: "توصيل أسماك مشوية ساخنة وبأعلى معايير النظافة",
+                delivPoint3: "طلب سهل بضغطة زر عبر واتساب",
+                delivCardCta: "اطلب التوصيل الآن",
+                contactBadge: "جاهزون لاستقبالكم وتلبية طلباتكم",
+                contactHeading: "اتصل بنا أو اطلب مباشرة عبر واتساب",
+                contactSub: "لطلب الأسماك الطازجة، خدمة التوصيل، أو حجز جلسة في مطعمنا على النهر، يمكنكم الاتصال مباشرة أو مراسلتنا عبر واتساب.",
+                addrTitle: "عنوان مصيف ومطعم مام غريب:",
+                addrLine1: "چومان - الطريق العام حاجي عمران، فوق قرية دربند",
+                addrLine2: "منطقة جبلية ساحرة على ضفاف النهر",
+                phonesLabel: "أرقام الهاتف والواتساب المباشر:",
+                line1Label: "الخط الأول (كورك)",
+                line2Label: "الخط الثاني (آسياسيل)",
+                btnCall: "اتصال",
+                btnWhatsapp: "واتساب",
+                formTitle: "نموذج الطلب السريع عبر واتساب",
+                formSub: "اختر نوع السمك وطريقة التحضير وأرسل طلبك مباشرة إلى واتساب المصيف",
+                lblName: "الاسم الكريم",
+                phName: "مثال: أحمد محمد",
+                lblService: "نوع الخدمة",
+                optDelivery: "طلب توصيل (Delivery)",
+                optTable: "حجز طاولة في المطعم",
+                optPickup: "استلام أسماك طازجة من الموقع",
+                lblFish: "اختر نوع السمك",
+                optOrange: "سلمون برتقالي اللحم",
+                optCarp: "سمك الكارب (Fresh Carp)",
+                optWhite: "سلمون أبيض اللحم",
+                optMixed: "مشكل (أكثر من نوع)",
+                lblPrep: "طريقة التحضير",
+                optGrilled: "مشوي وجاهز للأكل",
+                optCleaned: "طازج ومنظف (نيء)",
+                optLive: "سمك حي",
+                lblNotes: "الكمية (بالكيلو أو العدد) والملاحظات أو عنوان التوصيل",
+                phNotes: "مثال: ٣ كيلو سلمون برتقالي اللحم مشوي، توصيل إلى مركز چومان...",
+                sendBtn1: "إرسال إلى 07501335292",
+                sendBtn2: "إرسال إلى 07734409214",
+                footerEst: "في خدمتكم منذ عام ٢٠١٠",
+                footerAbout: "أجود الأسماك الطازجة (الكارب، السلمون برتقالي اللحم، السلمون أبيض اللحم) من مياه الجبال العذبة ومطعم على ضفاف النهر في چومان.",
+                footerLinksTitle: "أقسام الموقع",
+                footerContactTitle: "العنوان والاتصال",
+                copyright: "© ٢٠٢٦ مصيف ومطعم مام غريب. جميع الحقوق محفوظة.",
+                footerTagline: "أسماك طازجة • مطعم • توصيل | چومان",
+                toastLang: "تم تغيير اللغة إلى العربية",
+                toastSelected: "تم الاختيار، يرجى إرسال التفاصيل.",
+                toastRedirect: "جاري التحويل إلى واتساب...",
+                waGreeting: "مرحباً مصيف ومطعم مام غريب، أود تقديم طلب.",
+                waHeader: "مرحباً مصيف ومطعم مام غريب 🐟🌿\nطلب جديد من الموقع الإلكتروني:",
+                waName: "👤 الاسم",
+                waService: "📌 نوع الخدمة",
+                waFish: "🐟 نوع السمك",
+                waPrep: "🔥 طريقة التحضير",
+                waNotes: "📝 الكمية والملاحظات",
+                waDefaultGuest: "ضيف كريم",
+                waDefaultNotes: "لا يوجد"
+            },
+            en: {
+                pageTitle: "Hawargay Mam Gharib | Fresh Fish & Riverside Restaurant Since 2010",
+                topAddress: "Choman - Haji Omaran Main Road, Above Darband Village",
+                brandName: "Hawargay Mam Gharib",
+                brandSub: "Fresh Fish & Restaurant • Est. 2010",
+                navHome: "Home",
+                navAbout: "About Us",
+                navFish: "Fresh Fish Menu",
+                navServices: "Restaurant & Delivery",
+                navContact: "Location & Contact",
+                navOrderBtn: "Quick Order",
+                mobileOrderBtn: "Order via WhatsApp",
+                heroBadge: "Serving You Since 2010 • Over 16 Years of Experience",
+                heroTitle: "Hawargay Mam Gharib",
+                heroSubtitle: "Authentic Taste of Fresh Fish in the Heart of Mountains & Riverside",
+                heroDesc: "Nestled in the scenic mountains of Choman right along the crystal-clear, cold river waters, we raise the finest Fresh Carp, Orange-fleshed Salmon, and White-fleshed Salmon—served freshly grilled at our riverside restaurant or delivered straight to you.",
+                heroBtnFish: "Explore Fresh Fish",
+                heroBtnOrder: "Order & Book Now",
+                stat1Val: "2010",
+                stat1Label: "Year Established",
+                stat2Val: "100%",
+                stat2Label: "Live & Fresh Fish",
+                stat3Val: "Riverside",
+                stat3Label: "Scenic Mountain Resort",
+                cardOverlayTop: "Pure Mountain River Water",
+                cardOverlayBottom: "Unmatched Fresh & Healthy Taste",
+                miniRestTitle: "Fish Restaurant",
+                miniRestSub: "Riverside Nature Dining",
+                miniDelivTitle: "Fast Delivery",
+                miniDelivSub: "Delivered Fresh & Hot",
+                expYearsTitle: "Years of Experience in Fish Farming & Grilling",
+                expYearsDesc: "Since 2010, we have earned the trust of thousands of families and travelers through hygiene, quality, and unforgettable flavor.",
+                riverWaterTitle: "Pure Running River Water",
+                riverWaterDesc: "Our ponds are fed directly by the cold, clean mountain rivers of Choman, ensuring firm, clean-tasting, and delicious fish.",
+                aboutBadge: "Our Story & Heritage",
+                aboutHeading: "Why Is Hawargay Mam Gharib the #1 Choice for Fresh Fish Lovers?",
+                aboutBody: "Established in 2010 in a breathtaking mountainous riverside location in Choman (Haji Omaran Main Road, above Darband Village), Hawargay Mam Gharib is more than a fish market—it is a complete nature and culinary retreat.",
+                feat1Title: "100% Live & Fresh Daily Catch",
+                feat1Desc: "Upon your order, live fish are taken straight from our flowing river ponds and cleaned or grilled to your preference.",
+                feat2Title: "Family & Tourist Riverside Atmosphere",
+                feat2Desc: "Our restaurant sits right beside the river surrounded by majestic peaks—ideal for families, gatherings, and visitors.",
+                feat3Title: "Fast & Hygienic Delivery Service",
+                feat3Desc: "We deliver fresh cleaned fish or hot grilled meals packaged with utmost care.",
+                fishSecBadge: "Our Fresh Selection",
+                fishSecTitle: "Finest Varieties of Fresh Fish",
+                fishSecSub: "We specialize in three premium fish varieties raised in Choman's cold mountain waters. Available fresh (cleaned) or charcoal-grilled at our restaurant.",
+                carpBadge: "Live & Fresh",
+                carpTag: "Ideal for Grilling & Masgouf",
+                carpTitle: "Fresh Carp",
+                carpDesc: "Authentic river-raised Carp with tender, rich meat—the ultimate choice for traditional charcoal grilling and Masgouf.",
+                tagCleaned: "Cleaned & Ready",
+                tagGrilled: "Grilled in Restaurant",
+                carpOrderBtn: "Order Fresh Carp",
+                orangeBadge: "Most Popular • Premium",
+                orangeTag: "Rich in Omega-3",
+                orangeTitle: "Orange-Fleshed Salmon",
+                orangeDesc: "Mountain-raised Orange-fleshed Salmon nurtured in Choman's icy spring waters. Boasts a vibrant natural color and exquisite royal flavor.",
+                tagPondFresh: "Pond Fresh",
+                tagGrilledFillet: "Grilled or Fillet",
+                orangeOrderBtn: "Order Orange Salmon",
+                whiteBadge: "Cold Mountain Water",
+                whiteTag: "Delicate & Lean Meat",
+                whiteTitle: "White-Fleshed Salmon",
+                whiteDesc: "A prized variety of Salmon featuring light, tender white flesh. Raised in pure river currents for a clean, delicate taste.",
+                tagFreshCleaned: "Fresh & Cleaned",
+                tagGrilledFried: "Grilled or Pan-Seared",
+                whiteOrderBtn: "Order White Salmon",
+                servSecBadge: "Our Services",
+                servSecTitle: "Riverside Restaurant & Fast Delivery",
+                restCardTitle: "Hawargay Mam Gharib Fish Restaurant",
+                restCardDesc: "Enjoy freshly grilled fish accompanied by crisp salads, warm bread, and refreshments right beside the soothing sound of the river. Dedicated seating for families and groups.",
+                restPoint1: "Hand-pick your live fish directly from our ponds",
+                restPoint2: "Scenic outdoor seating right on the riverbank",
+                restPoint3: "Welcoming families and travelers all week long",
+                restCardCta: "Reserve a Table",
+                delivCardTitle: "Delivery Service",
+                delivCardDesc: "Want to enjoy our signature fish at home or at your picnic spot? Our delivery service brings fresh cleaned fish or hot grilled meals straight to your door.",
+                delivPoint1: "Fresh cleaned fish delivered by weight",
+                delivPoint2: "Hot, freshly grilled fish packed cleanly",
+                delivPoint3: "One-click ordering directly via WhatsApp",
+                delivCardCta: "Order Delivery Now",
+                contactBadge: "Ready to Welcome You & Take Your Orders",
+                contactHeading: "Call Us or Order Instantly via WhatsApp",
+                contactSub: "For fresh fish orders, delivery, or table reservations at our riverside restaurant, reach out by phone or send us a WhatsApp message.",
+                addrTitle: "Hawargay Mam Gharib Location:",
+                addrLine1: "Choman - Haji Omaran Main Road, Above Darband Village",
+                addrLine2: "Scenic Mountainous Riverside Resort",
+                phonesLabel: "Direct Mobile & WhatsApp Numbers:",
+                line1Label: "Line 1 (Korek)",
+                line2Label: "Line 2 (Asiacell)",
+                btnCall: "Call",
+                btnWhatsapp: "WhatsApp",
+                formTitle: "Quick WhatsApp Order Builder",
+                formSub: "Select your fish variety and preparation style to send your order directly via WhatsApp",
+                lblName: "Your Name",
+                phName: "e.g., Aram Hassan",
+                lblService: "Service Type",
+                optDelivery: "Home / Picnic Delivery",
+                optTable: "Restaurant Table Reservation",
+                optPickup: "Fresh Fish Pickup",
+                lblFish: "Select Fish Variety",
+                optOrange: "Orange-Fleshed Salmon",
+                optCarp: "Fresh Carp",
+                optWhite: "White-Fleshed Salmon",
+                optMixed: "Mixed (Multiple Varieties)",
+                lblPrep: "Preparation Style",
+                optGrilled: "Grilled & Ready to Eat",
+                optCleaned: "Fresh & Cleaned (Raw)",
+                optLive: "Live Fish",
+                lblNotes: "Quantity (kg or pieces) & Notes / Delivery Address",
+                phNotes: "e.g., 3 kg Grilled Orange-fleshed Salmon, delivery to Choman center...",
+                sendBtn1: "Send to 07501335292",
+                sendBtn2: "Send to 07734409214",
+                footerEst: "Serving You Since 2010",
+                footerAbout: "Finest fresh fish (Carp, Orange-fleshed Salmon, White-fleshed Salmon) raised in pure mountain river waters & riverside restaurant in Choman.",
+                footerLinksTitle: "Quick Links",
+                footerContactTitle: "Address & Contact",
+                copyright: "© 2026 Hawargay Mam Gharib. All rights reserved.",
+                footerTagline: "Fresh Fish • Restaurant • Delivery | Choman",
+                toastLang: "Language switched to English",
+                toastSelected: "selected! Please complete your order details.",
+                toastRedirect: "Opening WhatsApp...",
+                waGreeting: "Hello Hawargay Mam Gharib, I would like to place an order.",
+                waHeader: "Hello Hawargay Mam Gharib 🐟🌿\nNew Order from Website:",
+                waName: "👤 Name",
+                waService: "📌 Service",
+                waFish: "🐟 Fish Type",
+                waPrep: "🔥 Preparation",
+                waNotes: "📝 Quantity & Notes",
+                waDefaultGuest: "Valued Guest",
+                waDefaultNotes: "None"
+            }
+        };
+
+        // Main Multilingual Switcher Function
+        function setLanguage(lang) {
+            if (!translations[lang]) return;
+            currentLang = lang;
+            const dict = translations[lang];
+
+            // 1. Update HTML lang and dir attributes (RTL for Kurdish & Arabic, LTR for English)
+            const htmlEl = document.documentElement;
+            htmlEl.setAttribute('lang', lang === 'ku' ? 'ckb' : lang);
+            htmlEl.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl');
+
+            // 2. Update Document Title
+            document.title = dict.pageTitle;
+
+            // 3. Update all elements with data-i18n attribute
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.textContent = dict[key];
+                }
+            });
+
+            // 4. Update Input & Textarea Placeholders
+            const nameInput = document.getElementById('customer-name');
+            const notesInput = document.getElementById('order-notes');
+            if (nameInput) nameInput.placeholder = dict.phName;
+            if (notesInput) notesInput.placeholder = dict.phNotes;
+
+            // 5. Update Active Language Button Styling
+            ['ku', 'ar', 'en'].forEach(code => {
+                const btn = document.getElementById(`btn-lang-${code}`);
+                if (btn) {
+                    if (code === lang) {
+                        btn.classList.add('active');
+                    } else {
+                        btn.classList.remove('active');
+                    }
+                }
+            });
+
+            // 6. Flip directional arrow icons inside service cards for LTR vs RTL
+            document.querySelectorAll('.fa-arrow-left, .fa-arrow-right').forEach(icon => {
+                if (lang === 'en') {
+                    icon.classList.remove('fa-arrow-left');
+                    icon.classList.add('fa-arrow-right');
+                } else {
+                    icon.classList.remove('fa-arrow-right');
+                    icon.classList.add('fa-arrow-left');
+                }
+            });
+
+            // 7. Save preference & notify user
+            try {
+                localStorage.setItem('mamgharib_lang', lang);
+            } catch (e) {}
+            showToast(dict.toastLang);
+        }
+
+        // Toggle Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Show smooth toast notification
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = msg;
+            toast.classList.remove('hidden');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3200);
+        }
+
+        // Pre-select fish from cards by key ('carp', 'orange', 'white')
+        function selectFishForOrder(fishKey) {
+            const fishSelect = document.getElementById('fish-type');
+            fishSelect.value = fishKey;
+            const selectedText = fishSelect.options[fishSelect.selectedIndex].text;
+            document.getElementById('order-now').scrollIntoView({ behavior: 'smooth' });
+            showToast(`${selectedText} — ${translations[currentLang].toastSelected}`);
+        }
+
+        // Pre-select service type ('table', 'delivery', 'pickup')
+        function selectServiceType(serviceKey) {
+            const serviceSelect = document.getElementById('service-type');
+            serviceSelect.value = serviceKey;
+        }
+
+        // Open direct WhatsApp chat in current language
+        function openQuickWhatsApp(phoneNumber) {
+            const dict = translations[currentLang];
+            const encodedMessage = encodeURIComponent(dict.waGreeting);
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            showToast(dict.toastRedirect);
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // Build formatted WhatsApp order message in the active language
+        function sendWhatsAppOrder(phoneNumber) {
+            const dict = translations[currentLang];
+            const name = document.getElementById('customer-name').value.trim() || dict.waDefaultGuest;
+            
+            const serviceSelect = document.getElementById('service-type');
+            const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+
+            const fishSelect = document.getElementById('fish-type');
+            const fishText = fishSelect.options[fishSelect.selectedIndex].text;
+
+            const prepSelect = document.getElementById('prep-type');
+            const prepText = prepSelect.options[prepSelect.selectedIndex].text;
+
+            const notes = document.getElementById('order-notes').value.trim() || dict.waDefaultNotes;
+
+            const message = 
+`${dict.waHeader}
+${dict.waName}: ${name}
+${dict.waService}: ${serviceText}
+${dict.waFish}: ${fishText}
+${dict.waPrep}: ${prepText}
+${dict.waNotes}: ${notes}`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            
+            showToast(dict.toastRedirect);
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // Initialize saved language if present (defaults to Kurdish 'ku')
+        window.addEventListener('DOMContentLoaded', () => {
+            try {
+                const savedLang = localStorage.getItem('mamgharib_lang');
+                if (savedLang && translations[savedLang] && savedLang !== 'ku') {
+                    setLanguage(savedLang);
+                }
+            } catch (e) {}
+        });
+    </script>
+</body>
+</html>
